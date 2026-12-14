@@ -13,9 +13,9 @@
 <!-- SOCIAL BADGES -->
 <p>
   <a href="https://github.com/rezzengineer">
-    <img src="https://img.shields.io/github/followers/rezzengineer?label=Followers&style=flat-square&color=58A6FF&labelColor=0d1117" />
+    <img src="https://img.shields.io/github/followers/reezakim?label=Followers&style=flat-square&color=58A6FF&labelColor=0d1117" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=rezzengineer&style=flat-square&color=58A6FF&label=Profile+Views" />
+  <img src="https://komarev.com/ghpvc/?username=reezakim&style=flat-square&color=58A6FF&label=Profile+Views" />
   <img src="https://img.shields.io/badge/Open%20to-Collaborate-58A6FF?style=flat-square&labelColor=0d1117" />
 </p>
 
@@ -76,14 +76,14 @@ currently  : Learning containerization, monitoring stacks & network automation
 
 <div align="center">
 
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=rezzzengineer&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF&text_color=c9d1d9&count_private=true" />
-<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rezzzengineer&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58A6FF&text_color=c9d1d9&langs_count=6" />
+<img height="160em" src="https://github-readme-stats.vercel.app/api?username=reezakim&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF&text_color=c9d1d9&count_private=true" />
+<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=reezakim&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58A6FF&text_color=c9d1d9&langs_count=6" />
 
 </div>
 
 <div align="center">
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com?user=rezzengineer&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=58A6FF&ring=58A6FF&fire=FF6B6B&currStreakLabel=58A6FF" />
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com?user=reezakim&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=58A6FF&ring=58A6FF&fire=FF6B6B&currStreakLabel=58A6FF" />
 
 </div>
 
