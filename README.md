@@ -1,132 +1,41 @@
-<div align="center">
+<p><img src="assets/banner.png" alt="Flat illustration of a desk with a coffee mug, a laptop showing a terminal and a small server rack. Text: Reza Hakim, I build and run my own servers." width="100%"></p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,100:1a1a2e&height=120&section=header&text=&fontSize=0" />
+I'm a first-year Informatics student at UIN Sunan Gunung Djati Bandung, with a background in computer networking (TKJ). I build small tools, deploy them on servers I manage myself, and I'm working toward a career in infrastructure and DevOps.
 
-<h1>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+RezaHakim+%F0%9F%91%8B;Junior+DevOps+Enthusiast;Infra+%26+Automation+Learner" alt="Typing SVG" />
-</h1>
+[Website](https://reezakim.my.id) · [LinkedIn](https://linkedin.com/in/rezahakim) · [Instagram](https://instagram.com/reezakim) · [Email](mailto:rezahakima@gmail.com)
 
-<p>
-  <em>Kelas 12 TKJ · IT Intern · Obsessed with clean infra, automation & self-hosted everything</em>
-</p>
+## Main project: PIKAT
 
-<!-- SOCIAL BADGES -->
-<p>
-  <a href="https://github.com/rezzengineer">
-    <img src="https://img.shields.io/github/followers/reezakim?label=Followers&style=flat-square&color=58A6FF&labelColor=0d1117" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=reezakim&style=flat-square&color=58A6FF&label=Profile+Views" />
-  <img src="https://img.shields.io/badge/Open%20to-Collaborate-58A6FF?style=flat-square&labelColor=0d1117" />
-</p>
+**[Try the demo](https://pikat.reezakim.my.id)** (no password needed, in Indonesian) · [Source code](https://github.com/reezakim/pikat) · [User guide source](https://github.com/reezakim/pakat)
 
-</div>
+PIKAT tracks equipment loans for the networking workshop at SMKN 1 Katapang. Students request tools, staff hand over a specific unit, and every returned item is inspected before the next person can borrow it.
 
----
+The parts I care about most as an infrastructure person:
 
-## ` whoami `
+- Demo and production run from separate Docker Compose setups.
+- Production is reached through Cloudflare Tunnel.
+- The container checks its `.env` at startup and stops with a clear message if something is wrong.
 
-```yaml
-name       : Reza Hakim Arafah
-role       : Junior IT / DevOps Enthusiast
-status     : IT Intern @ Company · Grade 12 TKJ Student
-location   : Indonesia 🇮🇩
-goal       : Become a DevOps Engineer
-focus      : Infrastructure Automation · Self-Hosting · Linux Systems
-currently  : Learning containerization, monitoring stacks & network automation
-```
+Built with Laravel, Filament, PostgreSQL and Docker Compose.
 
-> *"I believe good infrastructure should be invisible — automated, monitored, and out of the way."*
+## Other projects
 
----
+| Project | What it does |
+|:--|:--|
+| [noc-sentinel](https://github.com/reezakim/noc-sentinel) | Pings the devices on a network, shows which are up, slow or down, and logs every change.<br><sub>C++17</sub> |
+| [homelab-infra-gateway](https://github.com/reezakim/homelab-infra-gateway) | Puts a reverse proxy and network-wide ad blocking in one stack.<br><sub>Docker Compose, Nginx Proxy Manager, AdGuard Home</sub> |
+| [server-health-check](https://github.com/reezakim/server-health-check) | Warns when disk, memory or CPU usage crosses a limit.<br><sub>Bash, Docker</sub> |
+| [infra-learning-web](https://github.com/reezakim/infra-learning-web) | My portfolio site and learning lab.<br><sub>Astro, Tailwind CSS</sub> |
 
-## ` tech_stack `
+## Tools I use
 
-**OS & Server**
+- **Servers and networking:** Linux (Debian, Ubuntu), Nginx Proxy Manager, Cloudflare Tunnel, Tailscale
+- **Containers:** Docker, Docker Compose
+- **Code:** Bash, C++, PHP with Laravel
+- **Database:** PostgreSQL
 
-![Linux](https://img.shields.io/badge/Linux-Debian%2FUbuntu-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-11-0078D4?style=flat-square&logo=windows11&logoColor=white)
+## Learning now
 
-**Infrastructure & Networking**
-
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
-![Tailscale](https://img.shields.io/badge/Tailscale-VPN-243B53?style=flat-square&logo=tailscale&logoColor=white)
-![Netbird](https://img.shields.io/badge/Netbird-WireGuard%20Mesh-7C3AED?style=flat-square&logo=wireguard&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco-Packet%20Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-
-**Automation & Scripting**
-
-![Bash](https://img.shields.io/badge/Bash-Script-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-
-**Self-Hosting & Monitoring**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Uptime Kuma](https://img.shields.io/badge/Uptime%20Kuma-5CDD8B?style=flat-square&logo=uptimekuma&logoColor=black)
-![GLPI](https://img.shields.io/badge/GLPI-ITSM-005CAF?style=flat-square&logo=gnome&logoColor=white)
-
-**Web (Basic)**
-
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-
----
-
-## ` github_stats `
-
-<div align="center">
-
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=reezakim&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF&text_color=c9d1d9&count_private=true" />
-<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=reezakim&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58A6FF&text_color=c9d1d9&langs_count=6" />
-
-</div>
-
-<div align="center">
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com?user=reezakim&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=58A6FF&ring=58A6FF&fire=FF6B6B&currStreakLabel=58A6FF" />
-
-</div>
-
----
-
-## ` activity `
-
-<div align="center">
-
-[![Reza's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=reezakim&theme=github-compact&bg_color=0d1117&color=58A6FF&line=58A6FF&point=ffffff&hide_border=true)](https://github.com/reezakim)
-
-</div>
-
----
-
-## ` what_im_learning `
-
-```
-📦  Docker Compose multi-service stacks
-🔁  CI/CD concepts (GitHub Actions basics)
-📡  Network monitoring & alerting with Grafana + Prometheus
-🛡️  Zero-trust networking with Tailscale & Netbird
-📝  Writing cleaner, reusable Bash & PowerShell scripts
-```
-
----
-
-## ` connect `
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Reza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rezahakim)
-[![GitHub](https://img.shields.io/badge/GitHub-@rezzengineer-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rezzengineer)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rezahakima@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:0f0f0f&height=80&section=footer" />
-
-<sub>⚡ Profile auto-generated with passion · <a href="https://github.com/rezzengineer">@rezzengineer</a> · Indonesia 🇮🇩</sub>
-
-</div>
+- GitHub Actions, to test and deploy my projects automatically
+- Prometheus and Grafana, starting with a metrics endpoint for noc-sentinel
+- C++ beyond class, so I can write my own tools
